@@ -1,0 +1,7 @@
+{
+  "name": "temp-audit",
+  "version": "1.0.0",
+  "dependencies": {
+    "react-server-dom-webpack": "19.0.2"
+  }
+}

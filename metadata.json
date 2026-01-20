@@ -1,0 +1,5 @@
+{
+  "name": "NPM Vulnerability Checker",
+  "description": "An AI-powered tool to check NPM packages for known security vulnerabilities and receive a detailed audit summary.",
+  "requestFramePermissions": []
+}
